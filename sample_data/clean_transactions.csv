@@ -1,0 +1,115 @@
+transaction_id,timestamp,sender_account,receiver_account,amount,currency,transaction_type,channel,category,location,description
+TXN-10001,2026-12-01T10:18:00Z,ACC-011,ACC-004,16606.9,INR,payment,upi,retail_purchase,Pune,Routine retail purchase
+TXN-10003,2026-12-01T12:32:00Z,ACC-016,ACC-003,46687.9,INR,payment,neft,retail_purchase,Delhi,Routine retail purchase
+TXN-10005,2026-12-01T12:44:00Z,ACC-007,ACC-002,7911.72,INR,transfer,rtgs,invoice_settlement,Pune,Routine invoice settlement
+TXN-10004,2026-12-01T13:34:00Z,ACC-011,ACC-002,8251.44,INR,payment,neft,retail_purchase,Bengaluru,Routine retail purchase
+TXN-10002,2026-12-01T19:32:00Z,ACC-008,ACC-003,33796.05,INR,transfer,imps,vendor_payment,Mumbai,Routine vendor payment
+TXN-10006,2026-12-01T20:47:00Z,ACC-003,ACC-002,49252.03,INR,transfer,imps,payroll,Mumbai,Routine payroll
+TXN-10010,2026-12-02T09:47:00Z,ACC-002,ACC-001,30521.77,INR,transfer,rtgs,subscription,Mumbai,Routine subscription
+TXN-10008,2026-12-02T09:53:00Z,ACC-004,ACC-007,54558.48,INR,payment,upi,retail_purchase,Pune,Routine retail purchase
+TXN-10009,2026-12-02T15:47:00Z,ACC-008,ACC-004,34710.15,INR,transfer,rtgs,payroll,Mumbai,Routine payroll
+TXN-10007,2026-12-02T17:06:00Z,ACC-015,ACC-014,7823.55,INR,transfer,rtgs,subscription,Chennai,Routine subscription
+TXN-10013,2026-12-03T09:44:00Z,ACC-002,ACC-014,29737.57,INR,transfer,neft,vendor_payment,Mumbai,Routine vendor payment
+TXN-10015,2026-12-03T11:10:00Z,ACC-007,ACC-014,49150.35,INR,transfer,digital_payment,payroll,Mumbai,Routine payroll
+TXN-10012,2026-12-03T14:59:00Z,ACC-003,ACC-001,49471.07,INR,payment,upi,retail_purchase,Mumbai,Routine retail purchase
+TXN-10016,2026-12-03T15:36:00Z,ACC-008,ACC-012,30832.38,INR,transfer,upi,utility,Hyderabad,Routine utility
+TXN-10014,2026-12-03T16:06:00Z,ACC-015,ACC-002,50591.08,INR,transfer,neft,payroll,Delhi,Routine payroll
+TXN-10011,2026-12-03T20:41:00Z,ACC-016,ACC-001,38960.53,INR,transfer,neft,vendor_payment,Delhi,Routine vendor payment
+TXN-10019,2026-12-04T09:05:00Z,ACC-002,ACC-001,43564.05,INR,transfer,digital_payment,utility,Pune,Routine utility
+TXN-10017,2026-12-04T10:30:00Z,ACC-009,ACC-011,49236.92,INR,transfer,rtgs,invoice_settlement,Delhi,Routine invoice settlement
+TXN-10022,2026-12-04T10:54:00Z,ACC-014,ACC-015,17181.39,INR,transfer,imps,invoice_settlement,Delhi,Routine invoice settlement
+TXN-10018,2026-12-04T12:01:00Z,ACC-009,ACC-005,28228.7,INR,transfer,rtgs,invoice_settlement,Mumbai,Routine invoice settlement
+TXN-10023,2026-12-04T14:48:00Z,ACC-007,ACC-014,18817.46,INR,transfer,rtgs,utility,Chennai,Routine utility
+TXN-10020,2026-12-04T15:10:00Z,ACC-007,ACC-012,8028.12,INR,transfer,rtgs,vendor_payment,Delhi,Routine vendor payment
+TXN-10021,2026-12-04T20:52:00Z,ACC-015,ACC-016,30113.42,INR,payment,neft,retail_purchase,Chennai,Routine retail purchase
+TXN-10027,2026-12-05T09:43:00Z,ACC-006,ACC-012,56306.03,INR,transfer,upi,invoice_settlement,Pune,Routine invoice settlement
+TXN-10025,2026-12-05T11:23:00Z,ACC-009,ACC-012,9119.71,INR,transfer,digital_payment,utility,Bengaluru,Routine utility
+TXN-10029,2026-12-05T11:31:00Z,ACC-001,ACC-002,28016.78,INR,payment,upi,retail_purchase,Mumbai,Routine retail purchase
+TXN-10028,2026-12-05T13:05:00Z,ACC-013,ACC-002,51445.79,INR,transfer,rtgs,subscription,Chennai,Routine subscription
+TXN-10030,2026-12-05T15:49:00Z,ACC-014,ACC-001,9471.59,INR,transfer,digital_payment,payroll,Chennai,Routine payroll
+TXN-10026,2026-12-05T20:37:00Z,ACC-002,ACC-010,4705.23,INR,transfer,neft,vendor_payment,Delhi,Routine vendor payment
+TXN-10024,2026-12-05T20:56:00Z,ACC-013,ACC-015,17392.49,INR,transfer,imps,invoice_settlement,Mumbai,Routine invoice settlement
+TXN-10031,2026-12-06T11:34:00Z,ACC-009,ACC-012,52899.97,INR,transfer,digital_payment,utility,Mumbai,Routine utility
+TXN-10036,2026-12-06T15:12:00Z,ACC-011,ACC-006,56086.17,INR,transfer,upi,invoice_settlement,Delhi,Routine invoice settlement
+TXN-10034,2026-12-06T18:24:00Z,ACC-007,ACC-009,34968.94,INR,transfer,upi,utility,Bengaluru,Routine utility
+TXN-10035,2026-12-06T18:41:00Z,ACC-013,ACC-012,8754.91,INR,transfer,imps,utility,Chennai,Routine utility
+TXN-10033,2026-12-06T20:20:00Z,ACC-016,ACC-004,33011.71,INR,transfer,rtgs,subscription,Bengaluru,Routine subscription
+TXN-10032,2026-12-06T20:24:00Z,ACC-002,ACC-010,57943.39,INR,transfer,digital_payment,invoice_settlement,Bengaluru,Routine invoice settlement
+TXN-10039,2026-12-07T09:58:00Z,ACC-003,ACC-006,19265.26,INR,transfer,upi,subscription,Hyderabad,Routine subscription
+TXN-10037,2026-12-07T11:22:00Z,ACC-009,ACC-006,46905.46,INR,transfer,neft,utility,Delhi,Routine utility
+TXN-10038,2026-12-07T12:44:00Z,ACC-015,ACC-005,19983.69,INR,transfer,rtgs,vendor_payment,Pune,Routine vendor payment
+TXN-10041,2026-12-07T14:30:00Z,ACC-015,ACC-013,50470.36,INR,payment,rtgs,retail_purchase,Bengaluru,Routine retail purchase
+TXN-10040,2026-12-07T15:44:00Z,ACC-014,ACC-009,32110.02,INR,payment,digital_payment,retail_purchase,Chennai,Routine retail purchase
+TXN-10047,2026-12-08T09:30:00Z,ACC-006,ACC-007,26739.87,INR,transfer,digital_payment,invoice_settlement,Pune,Routine invoice settlement
+TXN-10046,2026-12-08T14:05:00Z,ACC-016,ACC-010,19525.85,INR,transfer,imps,utility,Bengaluru,Routine utility
+TXN-10044,2026-12-08T14:42:00Z,ACC-003,ACC-008,21517.84,INR,transfer,upi,subscription,Mumbai,Routine subscription
+TXN-10043,2026-12-08T16:43:00Z,ACC-010,ACC-005,27406.55,INR,transfer,digital_payment,invoice_settlement,Pune,Routine invoice settlement
+TXN-10045,2026-12-08T16:44:00Z,ACC-012,ACC-006,11465.49,INR,transfer,neft,payroll,Mumbai,Routine payroll
+TXN-10042,2026-12-08T18:48:00Z,ACC-013,ACC-015,33704.09,INR,transfer,digital_payment,subscription,Pune,Routine subscription
+TXN-10048,2026-12-08T19:37:00Z,ACC-014,ACC-004,14421.41,INR,transfer,rtgs,vendor_payment,Mumbai,Routine vendor payment
+TXN-10055,2026-12-09T10:40:00Z,ACC-015,ACC-002,23651.76,INR,payment,neft,retail_purchase,Delhi,Routine retail purchase
+TXN-10050,2026-12-09T12:32:00Z,ACC-013,ACC-009,7689.83,INR,transfer,upi,subscription,Bengaluru,Routine subscription
+TXN-10052,2026-12-09T13:03:00Z,ACC-007,ACC-005,22612.34,INR,transfer,upi,utility,Pune,Routine utility
+TXN-10051,2026-12-09T18:45:00Z,ACC-002,ACC-012,39649.09,INR,transfer,neft,utility,Bengaluru,Routine utility
+TXN-10053,2026-12-09T19:28:00Z,ACC-003,ACC-010,13775.92,INR,transfer,rtgs,utility,Bengaluru,Routine utility
+TXN-10049,2026-12-09T20:22:00Z,ACC-001,ACC-003,5136.44,INR,payment,rtgs,retail_purchase,Delhi,Routine retail purchase
+TXN-10054,2026-12-09T20:24:00Z,ACC-004,ACC-010,29632.9,INR,transfer,rtgs,utility,Pune,Routine utility
+TXN-10059,2026-12-10T10:41:00Z,ACC-008,ACC-005,21535.5,INR,transfer,rtgs,subscription,Pune,Routine subscription
+TXN-10056,2026-12-10T14:47:00Z,ACC-009,ACC-006,54774.73,INR,transfer,neft,subscription,Mumbai,Routine subscription
+TXN-10061,2026-12-10T14:51:00Z,ACC-002,ACC-001,12765.91,INR,payment,imps,retail_purchase,Pune,Routine retail purchase
+TXN-10060,2026-12-10T16:26:00Z,ACC-016,ACC-003,55211.32,INR,transfer,neft,payroll,Mumbai,Routine payroll
+TXN-10057,2026-12-10T17:15:00Z,ACC-002,ACC-001,56240.52,INR,transfer,digital_payment,invoice_settlement,Hyderabad,Routine invoice settlement
+TXN-10058,2026-12-10T19:27:00Z,ACC-003,ACC-005,43284.04,INR,transfer,upi,payroll,Hyderabad,Routine payroll
+TXN-10063,2026-12-11T11:06:00Z,ACC-005,ACC-016,23519.68,INR,transfer,upi,payroll,Delhi,Routine payroll
+TXN-10065,2026-12-11T12:26:00Z,ACC-006,ACC-005,18183.91,INR,transfer,imps,subscription,Bengaluru,Routine subscription
+TXN-10068,2026-12-11T13:51:00Z,ACC-013,ACC-003,10228.24,INR,transfer,imps,vendor_payment,Delhi,Routine vendor payment
+TXN-10066,2026-12-11T16:54:00Z,ACC-001,ACC-010,39368.74,INR,transfer,neft,utility,Chennai,Routine utility
+TXN-10062,2026-12-11T17:06:00Z,ACC-003,ACC-015,18749.04,INR,transfer,rtgs,invoice_settlement,Mumbai,Routine invoice settlement
+TXN-10064,2026-12-11T20:23:00Z,ACC-010,ACC-016,53936.55,INR,transfer,imps,invoice_settlement,Mumbai,Routine invoice settlement
+TXN-10067,2026-12-11T20:45:00Z,ACC-002,ACC-014,42013.39,INR,payment,rtgs,retail_purchase,Bengaluru,Routine retail purchase
+TXN-10070,2026-12-12T09:08:00Z,ACC-001,ACC-003,31439.27,INR,transfer,rtgs,subscription,Mumbai,Routine subscription
+TXN-10073,2026-12-12T09:12:00Z,ACC-013,ACC-012,25159.98,INR,transfer,digital_payment,payroll,Pune,Routine payroll
+TXN-10071,2026-12-12T12:43:00Z,ACC-015,ACC-005,37415.43,INR,transfer,neft,invoice_settlement,Hyderabad,Routine invoice settlement
+TXN-10069,2026-12-12T13:43:00Z,ACC-015,ACC-016,16957.0,INR,payment,digital_payment,retail_purchase,Bengaluru,Routine retail purchase
+TXN-10072,2026-12-12T20:33:00Z,ACC-003,ACC-013,21873.5,INR,transfer,rtgs,payroll,Hyderabad,Routine payroll
+TXN-10078,2026-12-13T09:26:00Z,ACC-008,ACC-013,52584.3,INR,payment,rtgs,retail_purchase,Hyderabad,Routine retail purchase
+TXN-10076,2026-12-13T10:34:00Z,ACC-010,ACC-008,41519.14,INR,transfer,digital_payment,vendor_payment,Mumbai,Routine vendor payment
+TXN-10074,2026-12-13T10:35:00Z,ACC-013,ACC-016,26756.4,INR,transfer,upi,payroll,Pune,Routine payroll
+TXN-10077,2026-12-13T13:25:00Z,ACC-014,ACC-013,47234.3,INR,transfer,neft,subscription,Pune,Routine subscription
+TXN-10075,2026-12-13T18:33:00Z,ACC-012,ACC-010,53393.69,INR,transfer,neft,utility,Bengaluru,Routine utility
+TXN-10080,2026-12-14T10:19:00Z,ACC-002,ACC-010,37161.97,INR,transfer,digital_payment,subscription,Hyderabad,Routine subscription
+TXN-10082,2026-12-14T13:01:00Z,ACC-011,ACC-016,40417.05,INR,transfer,imps,subscription,Delhi,Routine subscription
+TXN-10081,2026-12-14T14:04:00Z,ACC-014,ACC-004,49091.19,INR,transfer,imps,vendor_payment,Hyderabad,Routine vendor payment
+TXN-10084,2026-12-14T14:55:00Z,ACC-016,ACC-002,41154.37,INR,payment,digital_payment,retail_purchase,Chennai,Routine retail purchase
+TXN-10079,2026-12-14T19:02:00Z,ACC-012,ACC-015,41857.32,INR,transfer,neft,vendor_payment,Delhi,Routine vendor payment
+TXN-10083,2026-12-14T19:57:00Z,ACC-003,ACC-005,54471.51,INR,transfer,rtgs,vendor_payment,Pune,Routine vendor payment
+TXN-10087,2026-12-15T09:34:00Z,ACC-010,ACC-002,5812.36,INR,transfer,neft,utility,Hyderabad,Routine utility
+TXN-10091,2026-12-15T14:17:00Z,ACC-016,ACC-005,14525.42,INR,transfer,rtgs,payroll,Pune,Routine payroll
+TXN-10088,2026-12-15T15:23:00Z,ACC-010,ACC-016,4029.94,INR,payment,upi,retail_purchase,Delhi,Routine retail purchase
+TXN-10086,2026-12-15T16:02:00Z,ACC-001,ACC-008,51290.22,INR,payment,rtgs,retail_purchase,Delhi,Routine retail purchase
+TXN-10089,2026-12-15T17:37:00Z,ACC-013,ACC-014,49465.02,INR,transfer,rtgs,vendor_payment,Chennai,Routine vendor payment
+TXN-10085,2026-12-15T17:45:00Z,ACC-010,ACC-004,40023.81,INR,transfer,upi,payroll,Bengaluru,Routine payroll
+TXN-10090,2026-12-15T18:55:00Z,ACC-014,ACC-007,13877.14,INR,transfer,digital_payment,vendor_payment,Mumbai,Routine vendor payment
+TXN-10095,2026-12-16T11:08:00Z,ACC-007,ACC-011,33971.49,INR,payment,digital_payment,retail_purchase,Chennai,Routine retail purchase
+TXN-10096,2026-12-16T14:12:00Z,ACC-005,ACC-010,4420.63,INR,transfer,neft,utility,Hyderabad,Routine utility
+TXN-10092,2026-12-16T14:22:00Z,ACC-011,ACC-003,45835.65,INR,transfer,digital_payment,invoice_settlement,Bengaluru,Routine invoice settlement
+TXN-10093,2026-12-16T15:11:00Z,ACC-014,ACC-003,26557.59,INR,transfer,upi,vendor_payment,Pune,Routine vendor payment
+TXN-10094,2026-12-16T17:37:00Z,ACC-004,ACC-015,45156.63,INR,transfer,rtgs,utility,Bengaluru,Routine utility
+TXN-10098,2026-12-17T18:19:00Z,ACC-016,ACC-008,9518.74,INR,transfer,rtgs,payroll,Delhi,Routine payroll
+TXN-10097,2026-12-17T18:48:00Z,ACC-002,ACC-016,49760.17,INR,transfer,rtgs,utility,Hyderabad,Routine utility
+TXN-10099,2026-12-17T18:52:00Z,ACC-001,ACC-002,8848.25,INR,transfer,rtgs,payroll,Mumbai,Routine payroll
+TXN-10100,2026-12-17T20:24:00Z,ACC-012,ACC-005,55982.87,INR,transfer,upi,vendor_payment,Pune,Routine vendor payment
+TXN-10105,2026-12-18T10:33:00Z,ACC-015,ACC-009,27100.75,INR,transfer,upi,vendor_payment,Bengaluru,Routine vendor payment
+TXN-10103,2026-12-18T13:06:00Z,ACC-004,ACC-003,49158.58,INR,transfer,digital_payment,vendor_payment,Delhi,Routine vendor payment
+TXN-10101,2026-12-18T14:37:00Z,ACC-005,ACC-002,9528.58,INR,transfer,imps,vendor_payment,Delhi,Routine vendor payment
+TXN-10104,2026-12-18T16:15:00Z,ACC-015,ACC-007,8469.42,INR,transfer,neft,invoice_settlement,Delhi,Routine invoice settlement
+TXN-10102,2026-12-18T20:07:00Z,ACC-014,ACC-008,20849.04,INR,transfer,rtgs,utility,Hyderabad,Routine utility
+TXN-10109,2026-12-19T09:59:00Z,ACC-008,ACC-014,45420.51,INR,transfer,imps,utility,Hyderabad,Routine utility
+TXN-10110,2026-12-19T10:23:00Z,ACC-007,ACC-014,56824.89,INR,transfer,digital_payment,subscription,Mumbai,Routine subscription
+TXN-10107,2026-12-19T11:20:00Z,ACC-006,ACC-015,22552.09,INR,transfer,imps,invoice_settlement,Mumbai,Routine invoice settlement
+TXN-10108,2026-12-19T14:11:00Z,ACC-014,ACC-001,24374.2,INR,transfer,upi,vendor_payment,Pune,Routine vendor payment
+TXN-10106,2026-12-19T17:43:00Z,ACC-006,ACC-003,33708.0,INR,transfer,upi,payroll,Mumbai,Routine payroll
+TXN-10111,2026-12-20T14:02:00Z,ACC-002,ACC-004,33383.44,INR,transfer,rtgs,vendor_payment,Bengaluru,Routine vendor payment
+TXN-10113,2026-12-20T16:41:00Z,ACC-016,ACC-002,53210.84,INR,transfer,neft,invoice_settlement,Chennai,Routine invoice settlement
+TXN-10114,2026-12-20T17:46:00Z,ACC-002,ACC-015,28934.37,INR,transfer,digital_payment,utility,Bengaluru,Routine utility
+TXN-10112,2026-12-20T19:40:00Z,ACC-013,ACC-011,19807.34,INR,transfer,digital_payment,payroll,Delhi,Routine payroll
