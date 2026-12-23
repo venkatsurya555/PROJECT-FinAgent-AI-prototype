@@ -1,27 +1,21 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
-*.egg-info/
-.pytest_cache/
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
 
-# Environment & secrets
+# Build outputs
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Environment files
 .env
-backend/.env
-frontend/.env.local
+.env.*
+!.env.example
 
-# Databases & generated files
-*.db
-*.sqlite3
-backend/generated_reports/
-backend/uploads/
-
-# Node / Frontend
-frontend/node_modules/
-frontend/dist/
-.vite/
+# Vercel
+.vercel/
 
 # IDE & OS
 .vscode/

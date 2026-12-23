@@ -1,29 +1,20 @@
-# FinAgent AI — System Architecture
+# FinAgent AI — Static Vercel Architecture
 
-## High-Level Architecture
+FinAgent AI is structured as a **single static SPA** hosted directly on **Vercel** with zero backend infrastructure or environment variables.
 
 ```mermaid
 flowchart LR
-  UI["React + Vite + TS + Tailwind\n(Recharts + React Flow)"] -->|REST + JWT| API["FastAPI Backend\n(RBAC + Pydantic)"]
-  API --> DB[("PostgreSQL / SQLite\nSQLAlchemy ORM + Alembic")]
-  API --> DET["Hybrid Detection Engine\n(Rules + IQR/Z-Score + IsolationForest)"]
-  API --> GRAPH["NetworkX Graph Engine\n(Centrality, Shortest Path, Cycles)"]
-  API --> LG["LangGraph StateGraph\n6 Specialized Agents"]
-  LG --> A1["1. Detection Agent"]
-  A1 --> A2["2. Evidence Agent"]
-  A2 --> A3["3. Relationship Agent"]
-  A3 --> A4["4. Compliance Agent"]
-  A4 --> A5["5. Risk Analysis Agent"]
-  A5 --> A6["6. Report Agent"]
-  A6 --> PDF["ReportLab PDF Exporter"]
-  LG -. optional .-> LLM["Configurable LLM Provider\n(Graceful Rule-Based Fallback)"]
+  UI["React 18 + Vite 6 + TS + Tailwind\n(12 Interactive Screens)"] --> API["Static API Adapter\n(src/lib/api.ts)"]
+  API --> ENG["Client-Side Engine\n(src/lib/staticEngine.ts)"]
+  ENG --> DATA["Static Synthetic Dataset\n(src/data/staticTransactions.json\n& staticDataset.ts)"]
+  ENG --> LS[("Browser localStorage\n(Persists Uploads, Cases,\nDecisions & Audit Log)")]
+  ENG --> PDF["Pure TS PDF 1.4 Exporter\n(src/lib/pdfExport.ts)"]
+  UI --> CSV["Static Sample CSVs\n(public/sample_data/*.csv)"]
 ```
 
-## Key Design Decisions
+## Key Architectural Guarantees
 
-1. **Zero-Hallucination Evidence Model:** Every `Evidence` record (`EVD-*`) explicitly stores `source_transaction_ids`, `source_reference`, `verification_status` (`verified_record` vs `analytical_derived`), and `is_ai_generated=False`.
-2. **Non-Accusatory Terminology:** Alerts, risk scores, and reports explicitly distinguish *suspicious statistical/pattern anomalies* from *confirmed fraud*. Risk scores (0–100) are documented heuristic indicators rather than calibrated criminal probabilities.
-3. **Configurable Demo Compliance Rules:** Every default rule (`DEMO-RULE-001` through `DEMO-RULE-006`) carries `is_demo_rule=True` and explicitly documents that it is NOT a statutory or regulatory mandate.
-4. **LLM-Optional Resilience:** `LLMProviderInterface` returns `None` cleanly when unconfigured or unreachable, so all six LangGraph agents execute complete Python/Pandas/Scikit-learn/NetworkX workflows deterministically.
-5. **Append-Only Auditability:** All critical actions (auth, CSV upload, detection, investigation start, agent completion, report generation, human decision) append immutable `AuditLog` entries.
-6. **Database Portability:** Uses SQLAlchemy 2.0 ORM supporting PostgreSQL in Docker/production and SQLite locally for zero-friction evaluation.
+1. **Zero Backend Dependencies:** All REST routes used by the UI (`/api/auth/*`, `/api/dashboard`, `/api/transactions/*`, `/api/detection/run`, `/api/alerts`, `/api/investigations/*`, `/api/agents/status`, `/api/network/*`, `/api/evidence`, `/api/compliance/*`, `/api/reports`, `/api/assistant/ask`, `/api/audit`) resolve locally via `src/lib/api.ts`.
+2. **Real In-Browser Computation:** Detection patterns, directed graph cycle discovery, fund tracing, CSV validation, compliance rule evaluation, and 6-agent investigation outputs are computed dynamically from the actual active transaction list.
+3. **Resettable State:** Clearing `localStorage` key `finagent_static_store_v1` restores the clean initial static snapshot (`136` transactions, seeded alerts, and `CASE-DEMO01`).
+4. **Zero-Config Vercel Deployment:** Root `vercel.json` defines Vite build settings and SPA fallback rewrites so every deep link (`/network`, `/investigations/1`, `/audit`, etc.) works cleanly in production.
